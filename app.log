@@ -1,0 +1,11 @@
+2026-11-27 20:05:05,418 - AppLogger - DEBUG - This is a DEBUG message
+2026-11-27 20:05:05,418 - AppLogger - INFO - This is an INFO message
+2026-11-27 20:05:05,419 - AppLogger - WARNING - This is a WARNING message
+2026-11-27 20:05:05,419 - AppLogger - ERROR - This is an ERROR message
+2026-11-27 20:05:05,419 - AppLogger - CRITICAL - This is a CRITICAL message
+2026-11-27 20:05:05,419 - AppLogger - ERROR - Division failed
+Traceback (most recent call last):
+  File "c:\Python\Experiment_14.py", line 38, in <module>
+    result = 10 / 0
+             ~~~^~~
+ZeroDivisionError: division by zero
